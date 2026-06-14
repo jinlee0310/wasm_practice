@@ -1,0 +1,5 @@
+# Editor
+.vscode/
+
+# Rust build artifacts
+call_library/target/
