@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>call cpp</title>
+    <script>
+      var Module = {
+        onRuntimeInitialized: function () {
+          const myClass = new Module.Analysis(33);
+
+          form.before.value = myClass.m_val;
+
+          myClass.setPlus(44);
+
+          form.after.value = myClass.m_val;
+
+          form.square.value = myClass.squareValue();
+        },
+      };
+    </script>
+    <script src="./call_cpp.js"></script>
+  </head>
+  <body>
+    <form method="get" id="form" onsubmit="return false;">
+      BEFORE <input type="text" size="10" name="before" /> <br />
+      AFTER <input type="text" size="10" name="after" /> <br />
+      SQUARE <input type="text" size="10" name="square" />
+    </form>
+  </body>
+</html>
